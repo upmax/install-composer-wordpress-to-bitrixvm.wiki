@@ -4,6 +4,8 @@ Install composer wordpress to BitrixVM
 
 Установка через composer wordpress на BitrixVM.
 
+***
+
 #Установим виртуальную машину BitrixVM
 
 #Подключаемся по SSH к серверу.
